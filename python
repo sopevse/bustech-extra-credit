@@ -1,0 +1,27 @@
+### Your name:Sophie
+
+### The Hash:9f8d2fa2b6f1
+
+# Online Python - IDE, Editor, Compiler, Interpreter
+
+import hashlib
+
+# Function Definition
+def student_hash(name):
+# Limit name to max 10 characters
+name = name[:10]
+    
+# Convert to bytes
+name_bytes = name.encode('utf-8')
+    
+# Create SHA-256 hash
+hash_object = hashlib.sha256(name_bytes)
+    
+# Convert to hexadecimal and shorten
+return hash_object.hexdigest()[:12]
+# User Input
+name = input("Enter student name (max 10 letters): ")
+
+# Output
+print(f"Hash for {name} is {student_hash(name)}")
+
